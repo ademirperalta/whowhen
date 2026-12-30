@@ -1,4 +1,4 @@
-# Photo library
+# WhoWhen
 
 A private, offline photo library for your own computer. It will answer one question quickly: **"Show me photos of this person, organized by when they were taken."**
 
@@ -47,5 +47,3 @@ Notes on the main technical choices are in [docs/decisions](docs/decisions/).
 ## License
 
 No license has been chosen yet, so all rights are reserved for now.
-
-"Photo library" is a temporary name.
