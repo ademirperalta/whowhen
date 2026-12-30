@@ -1,0 +1,9 @@
+# Same line endings on every system
+* text=auto eol=lf
+
+# Never alter image bytes, because fixtures are checked by digest
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.heic binary
+*.webp binary

@@ -1,0 +1,32 @@
+# Build output
+/target/
+
+# Local libraries and database sidecars
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Models and private data
+*.onnx
+/models/
+/private/
+/tests/fixtures/private/
+/benchmarks/inputs/
+/benchmarks/results/private/
+
+# Caches, logs and secrets
+/cache/
+/logs/
+*.log
+.env
+.env.*
+!.env.example
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+.idea/
+
+/docs/PLAN.md
+/benchmarks/hardware.toml
